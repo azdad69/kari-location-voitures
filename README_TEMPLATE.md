@@ -94,3 +94,33 @@ SGBD choisi : *MySQL x.x / PostgreSQL x.x*
 ## 10. Captures
 
 *Résultats de requêtes, messages d'erreur, ERD.*
+
+
+## US-01 — Analyse des données
+
+**Statut :** Analyse réalisée, validation finale à effectuer.
+
+### Fichiers analysés
+- `clients_brut.csv`
+- `vehicules_brut.csv`
+- `reservations_brut.csv`
+- `paiements_brut.csv`
+- `entretiens_brut.csv`
+
+### Travail réalisé
+- Identification des entités et des attributs.
+- Proposition des types SQL.
+- Identification des contraintes métier.
+- Détection des anomalies dans les fichiers CSV.
+- Documentation des décisions de nettoyage.
+
+### Livrable
+- `analyse/us01_analyse.sql`
+
+### Points à vérifier
+- Doublon potentiel R023.
+- Chevauchement des réservations R016 et R024.
+- Dates incorrectes de R025.
+- Classification de E10.
+- Normalisation du montant P018.
+
